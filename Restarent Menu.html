@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bootstrap Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light p-3 ">
+
+  <!-- Header -->
+  <div class="container text-center py-4">
+    <h1 class="display-5 fw-bold text-danger">🍽️ Hareesh Restaurant 🍽️</h1>
+    <p class="lead text-secondary">Fresh • Delicious • Affordable</p>
+    <hr>
+  </div>
+
+  <!-- About Restaurant -->
+  <div class="container my-4">
+    <div class="row align-items-center">
+      <div class="col-md-5 text-center">
+        <img src="Restaurant.jpeg" class="img-fluid rounded" alt="restaurant">
+      </div>
+      <div class="col-md-7">
+        <h2 class="text-success">About Us</h2>
+        <p>We serve high-quality food prepared with fresh ingredients. Visit us to taste the best meals in your city.</p>
+
+        <h5>Why Choose Us?</h5>
+        <ul class="list-group">
+          <li class="list-group-item list-group-item-success">Fresh Ingredients</li>
+          <li class="list-group-item list-group-item-warning">Quick Service</li>
+          <li class="list-group-item list-group-item-primary">Affordable Prices</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4 text-primary">Today's Special Menu</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="veg thali.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Veg Thali</h5>
+            <p class="card-text">Chapati • Rice • Curry • Dal</p>
+            <button class="btn btn-success w-100">Order ₹120</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="chicken.jpeg" class="card-img-top" height="275">
+          <div class="card-body">
+            <h5 class="card-title">Chicken Biryani</h5>
+            <p class="card-text">Authentic Hyderabad Biryani</p>
+            <button class="btn btn-danger w-100">Order ₹160</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="coffee.jpeg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cold Coffee</h5>
+            <p class="card-text">Chilled & Creamy</p>
+            <button class="btn btn-primary w-100">Order ₹60</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Price Table -->
+  <div class="container my-4">
+    <h2 class="text-center text-dark">Price List</h2>
+    <table class="table table-bordered table-striped text-center mt-3">
+      <thead class="table-dark">
+        <tr>
+          <th>Item</th>
+          <th>Category</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Veg Thali</td><td>Lunch</td><td>₹120</td></tr>
+        <tr><td>Biryani</td><td>Lunch/Dinner</td><td>₹160</td></tr>
+        <tr><td>Cold Coffee</td><td>Beverage</td><td>₹60</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 bg-dark text-light">
+    © 2025 My Restaurant. All Rights Reserved
+
